@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>INFO KOST MAHASISWA</title>
+  <!-- Favicon untuk tab browser -->
+  <link rel="icon" href="img/pageAtas.png">
+  <!-- Link CSS Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <!-- Link CSS ikon dari Remix Icon -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css"> 
+  <!-- CSS untuk halaman -->
+  <style>
+    /* Memastikan elemen html dan body memiliki tinggi penuh */
+    html, body {
+      height: 100%;
+      margin: 0;
+    }
+
+    /* Mengatur layout body dengan Flexbox */
+    body {
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Area utama fleksibel agar memenuhi sisa ruang kosong */
+    main {
+      flex: 1;
+    }
+
+    /* Lokasi dan gaya elemen lokasi */
+    .location {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      margin-top: 15px;
+      font-size: 15px;
+    }
+
+    /* Kontainer peta */
+    .map-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: 20px;
+      position: relative;
+    }
+
+    /* Gambar peta */
+    .map-image {
+      width: 80%;
+      max-width: 600px;
+      height: auto;
+    }
+
+    /* Tombol pada gambar peta */
+    .map-button {
+      background-color: #4CAF50;
+      color: white;
+      font-size: 16px;
+      padding: 10px 30px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      position: absolute; /* Posisi absolut pada gambar */
+      bottom: 165px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    /* Kontainer kontak */
+    .contact-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: 20px;
+    }
+
+    /* Item kontak */
+    .contact-item {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+      color: black;
+      margin-bottom: 10px;
+      padding: 10px;
+      transition: background-color 0.3s;
+      width: 100%;
+      max-width: 600px;
+    }
+
+    /* Efek hover untuk item kontak */
+    .contact-item:hover {
+      background-color: #e0e0e0;
+    }
+
+    /* Ikon kontak */
+    .ri-whatsapp-line,
+    .ri-instagram-line,
+    .ri-phone-line,
+    .ri-map-line {
+      color: black;
+      font-size: 24px;
+      margin-right: 8px;
+    }
+
+    /* Teks kontak */
+    .contact-text {
+      font-size: 18px;
+      color: black;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #f8f9fa; /* Warna latar belakang footer */
+      text-align: center; /* Teks di tengah */
+      padding: 10px 0; /* Padding atas dan bawah */
+      border-top: 1px solid #ddd; /* Garis pemisah */
+    }
+
+    /* Navigasi dalam footer */
+    footer .footer-nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #555;
+    }
+
+    /* Efek hover pada link footer */
+    footer .footer-nav a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg" data-bs-theme="dark" style="background-color: #231F20;">
+    <div class="container-fluid">
+      <img src="img/barAtas.png" alt="Navbar Logo" width="100" height="100">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+              aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <!-- Menu navigasi -->
+          <li class="nav-item">
+            <a class="nav-link" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="listKamar.html">Rekomendasi Kost</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">Tentang Kami</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="kontakkami.html">Kontak Kami</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Konten utama -->
+  <main>
+    <!-- Judul halaman -->
+     <P></P>
+    <h2 class="text-center">Lokasi dan Lingkungan Sekitar</h2>
+    <!-- Informasi lokasi -->
+    <div class="location">
+      <span class="location-icon">&#9742;</span>
+      <span>Jl Akses UI, Kota Depok, Depok</span>
+    </div>
+
+    <!-- Peta lokasi -->
+    <div class="map-container">
+      <img src="img/maps.png" alt="Peta" class="map-image">
+      <a href="https://maps.app.goo.gl/E5SMTmWAtYtm1UnL9" target="_blank">
+        <button class="map-button">Lihat Peta</button>
+      </a>
+    </div>
+
+    <!-- Kontak reservasi -->
+    <h1 class="text-center">Hubungi Kami untuk Reservasi:</h1>
+    <div class="contact-container">
+      <!-- Item kontak WhatsApp -->
+      <a href="https://wa.me/6281234567890" class="contact-item" target="_blank">
+        <i class="ri-whatsapp-line"></i>
+        <span class="contact-text">Hubungi Kami di WhatsApp</span>
+      </a>
+      <!-- Item kontak Instagram -->
+      <a href="https://www.instagram.com/" class="contact-item" target="_blank">
+        <i class="ri-instagram-line"></i>
+        <span class="contact-text">Ikuti Kami di Instagram</span>
+      </a>
+      <!-- Item kontak telepon -->
+      <a href="tel:+6281234567890" class="contact-item">
+        <i class="ri-phone-line"></i>
+        <span class="contact-text">Hubungi Kami Melalui Telepon</span>
+      </a>
+      <!-- Item kontak Google Maps -->
+      <a href="https://maps.app.goo.gl/E5SMTmWAtYtm1UnL9" class="contact-item" target="_blank">
+        <i class="ri-map-line"></i>
+        <span class="contact-text">Temukan Kami di Peta</span>
+      </a>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container text-center">
+      <!-- Teks copyright -->
+      <p class="mb-0">&copy; 2024 INFO KOST MAHASISWA</p>
+      <!-- Navigasi footer -->
+      <nav class="footer-nav">
+        <a href="#">Home</a>
+        <a href="#">Features</a>
+        <a href="#">Pricing</a>
+        <a href="#">FAQs</a>
+        <a href="#">About</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Script Bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
